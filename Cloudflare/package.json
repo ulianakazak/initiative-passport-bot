@@ -1,0 +1,1 @@
+{"name":"cg-initiative-pilot","version":"1.0.0","private":true,"type":"module","devDependencies":{"wrangler":"4.166.0"},"dependencies":{"fflate":"0.8.2"},"scripts":{"test":"node --test *.test.mjs"}}

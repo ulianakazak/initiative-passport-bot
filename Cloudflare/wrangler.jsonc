@@ -1,0 +1,39 @@
+{
+  "name": "initiative-passport-bot",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "ai": {
+    "binding": "AI"
+  },
+  "observability": {
+    "enabled": false
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "CHATS",
+        "class_name": "PilotChat"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "PilotChat"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "binding": "SETUP",
+      "name": "initiative-passport-bot-setup",
+      "class_name": "TelegramSetup"
+    }
+  ],
+  "vars": {
+    "PILOT_WEBHOOK_URL": "https://initiative-passport-bot.YOUR-SUBDOMAIN.workers.dev/telegram"
+  }
+}
